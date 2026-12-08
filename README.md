@@ -1,6 +1,6 @@
 # Salut, je suis Badis Aouadi 👋
 
-🎓 Étudiant ingénieur en **Data Science à ESPRIT** – 3ème année  
+🎓 Étudiant ingénieur en **Data Science à ESPRIT** – 4ème année  
 💻 Intéressé par le développement logiciel, la Data Science et l'intelligence artificielle  
  
 📍 Tunis, Tunisie
