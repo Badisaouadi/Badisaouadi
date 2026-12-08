@@ -33,7 +33,7 @@ Git · GitHub · Linux · Windows · Qt Creator · Visual Studio
 | Projet | Description | Technologies |
 |---|---|---|
 | [ProjectFlow](https://github.com/Badisaouadi/ProjectFlow) | Application de gestion de projets et de tâches avec tableau Kanban | Spring Boot · Angular · MySQL |
-| Gestion d'examens | Application desktop de gestion et de distribution d'examens | C++ · Qt · Oracle |
+| Gestion d'examens(https://github.com/Badisaouadi/exam-distribution-app) | Application desktop de gestion et de distribution d'examens | C++ · Qt · Oracle |
 | Marketplace Web | Plateforme e-commerce avec gestion des produits | PHP · JavaScript · HTML · CSS · MySQL |
 | ML Classification | Projet de classification avec des méthodes d'Ensemble Learning | Python · Scikit-learn · MLflow |
 
